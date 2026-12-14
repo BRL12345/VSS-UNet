@@ -1,0 +1,56 @@
+# Python caches and build artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+build/
+dist/
+*.egg-info/
+
+# Local environments and IDE settings
+.venv/
+venv/
+env/
+.idea/
+.vscode/
+.env
+.env.*
+!.env.example
+
+# Datasets (retain preparation instructions)
+**/data/*
+!**/data/README.md
+
+# Retain Synapse dataset split lists
+!/Synapse/data/Synapse/
+/Synapse/data/Synapse/*
+!/Synapse/data/Synapse/lists/
+/Synapse/data/Synapse/lists/*
+!/Synapse/data/Synapse/lists/lists_Synapse/
+/Synapse/data/Synapse/lists/lists_Synapse/*
+!/Synapse/data/Synapse/lists/lists_Synapse/train.txt
+!/Synapse/data/Synapse/lists/lists_Synapse/test_vol.txt
+
+# Pretrained weights (retain download instructions)
+**/pre_trained_weights/*
+!**/pre_trained_weights/README.md
+
+# Model weights and checkpoints
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+checkpoints/
+
+# Training outputs and logs
+results/
+outputs/
+logs/
+runs/
+*.log
+events.out.tfevents.*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
